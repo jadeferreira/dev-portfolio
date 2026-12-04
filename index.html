@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jade Ferreira, desenvolvedora Full Stack: sites, e-commerces e sistemas web com React, Next.js e Node.">
     <title>Jade Ferreira | Full Stack Developer</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,62 +25,32 @@
     </header>
 
     <main class="principal">
-        <div class="sectionApresentacao">
-            <section class="principalApresentacao">
-                <div class="divApresentacao">
-                    <p class="apresentacaoBotao">BEM-VINDO AO MEU MUNDO    </p>
-                    <h1 class="apresentacaoTituloPrincipal">Oi, eu sou <strong>Jade Ferreira</strong></h1>
-                    <p class="apresentacaoDescricaoDest">Desenvolvedora Fullstack & Criadora de Experiências Digitais</p>
-                    <p class="apresentacaoDescricao">Transformando ideias em <strong>soluções web modernas,</strong> funcionais e orientadas a resultado.</p>
-                </div>
-                <div class="contatoSocial" style="margin-top: 10px;">
-                    <div class="contatoSocialIcones">
-                        <a href="https://github.com/jadeferreira" target="_blank" class="contatoSocialIcone">
-                            <i class="fa-brands fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/jadeferreirae/" target="_blank" class="contatoSocialIcone">
-                            <i class="fa-brands fa-linkedin-in"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="divBotoes">
-                    <a class="divBotoesCtt" href="https://wa.me/5534999099583?text=Olá%20Jade%2C%20vim%20pelo%20seu%20portfólio!" target="_blank" class="btn primary"><i class="fas fa-mobile"></i>CONTATE-ME</a>
-                    <a class="divBotoesBaixar" href="assets/Curriculo.JadeFerreira.docx" download="Curriculo-Jade-Ferreira.docx" class="btn-cv"><i class="fas fa-download"></i>BAIXAR CURRÍCULO</a>
-                </div>
-            </section>
-
-            <section class="codeApresentacao revelar">
-                <div class="code-window">
-                    <div class="code-header">
-                        <div class="dots">
-                            <span class="dot roxoPrincipal"></span>
-                            <span class="dot roxoSecundario"></span>
-                            <span class="dot roxoTerceario"></span>
-                        </div>
-                            <span class="file-name">Portfolio.js</span>
-                    </div>
-            
-                    <div class="code-body">
-    <pre><code><span class="keyword">const</span> developer = {
-    name: <span class="string">'Jade Ferreira'</span>,
-    role: <span class="string">'Full-Stack Developer'</span>,
-    skills: [<span class="string">'HTML'</span>, <span class="string">'CSS'</span>, <span class="string">'JavaScript'</span>],
-    available: <span class="boolean">true</span>
-    };
-<span class="keyword">developer</span> showcase();`;
-    </code></pre>
-                    </div>
-                </div>
+    <section class="hero">
+        <div>
+            <p class="heroTag"><i>●</i> DISPONÍVEL PARA PROJETOS · BARUERI, SP</p>
+            <h1>Eu crio <span class="rotator" id="rotator">sites</span><br>que funcionam de verdade.</h1>
+            <p class="heroTxt">Jade Ferreira, desenvolvedora Full Stack. Faço sites, e-commerces e sistemas web, e estudo IA aplicada a dados.</p>
+            <div class="heroBtns">
+                <a class="btnP" href="#projetos">VER PROJETOS</a>
+                <a class="btnS" href="https://wa.me/5534999099583?text=Olá%20Jade%2C%20vim%20pelo%20seu%20portfólio!" target="_blank">FALAR COMIGO</a>
+                <a class="btnS" href="assets/Curriculo.JadeFerreira.docx" download="Curriculo-Jade-Ferreira.docx">CURRÍCULO</a>
             </div>
         </div>
+        <aside class="agora">
+            <h3>ATUALMENTE</h3>
+            <div><span>Estudando</span>Ciência de Dados &amp; IA</div>
+            <div><span>Construindo</span>FinFlow Pro</div>
+            <div><span>Stack</span>TypeScript · Next · Node · React </div>
+            <div><span>Localização</span>Barueri, SP</div>
+        </aside>
     </section>
-
+    <div class="marquee"><div class="marqueeTrack" id="marquee"></div></div>
     <section id="sobre" class="secaoSub revelar">
         <section class="secaoSubDescricao">
             <div class="techStack">
                 <div class="techStackLabel" style="margin-bottom: 20px;">
                     <span class="techStackLinha"></span>
-                    <span class="techStackLabelTexto">UM SOBRE MIM</span>
+                    <span class="techStackLabelTexto">SOBRE MIM</span>
                     <span class="techStackLinha"></span>
                 </div>
             </div>
@@ -106,7 +77,7 @@
             </div>
         </section>
         <section class="secaoSubImagem">
-            <img src="assets/images/foto-desktop.png" alt="Foto de perfil de Jade Ferreira. Cabelo castanho escuro até os ombros, olhos castanhos e sorriso amigável" class="secaoSubImagemFoto">
+            <img src="projetos/pessoal/foto-desktop.png" alt="Foto de perfil de Jade Ferreira. Cabelo castanho escuro até os ombros, olhos castanhos e sorriso amigável" class="secaoSubImagemFoto">
         </section>
     </section>
 
@@ -129,7 +100,7 @@
                     <i class="fab fa-dev"></i>
                 </div>
                 <div class="timelineData">
-                    <i class="fa-regular fa-calendar"></i> Marc 2025 – Dez 2025
+                    <i class="fa-regular fa-calendar"></i> Mar 2025 – Dez 2025
                 </div>
                 <div class="timelineCard">
                     <h3 class="timelineCardTitulo">Full Stack Developer</h3>
@@ -150,11 +121,11 @@
                 </div>
                 <div class="timelineCard">
                     <p class="timelineCardEmpresa">
-                        <img src="assets/images/foto-cafe.com.ava.jpg" alt="">
+                        <img src="projetos/pessoal/foto-cafe.com.ava.jpg" alt="">
                     </p>
                 </div>
             </div>
-        </section>>
+        </section>
         <!-- ----- EDUCAÇÃO ------ -->
         <div class="techStackLabel">
             <span class="techStackLinha"></span>
@@ -168,7 +139,7 @@
                     <i class="fab fa-dev"></i>
                 </div>
                 <div class="timelineData">
-                    <i class="fa-regular fa-calendar"></i> Aug 2023 – Dez 2025
+                    <i class="fa-regular fa-calendar"></i> Ago 2023 – Dez 2025
                 </div>
                 <div class="timelineCard">
                     <p class="timelineCardEmpresa">
@@ -252,7 +223,7 @@
             </div>
         </div>
         <section class="servicosTech">
-            <span>Se você precisa de um site, layout ou quer transformar uma ideia em um projeto digital, posso te ajudar.</span>
+            <p>Se você precisa de um site, layout ou quer transformar uma ideia em um projeto digital, posso te ajudar.</p>
             <section class="servicosUni">
                 <section class="servDescricao">
                     <i class="fas fa-desktop"></i>
@@ -274,74 +245,13 @@
     </section>
 
 <!------- PROJETOS ----- -->
-    <section id="projetos" class="sectionProjetos">
-        <div class="techStack">
-            <div class="techStackLabel">
-                <span class="techStackLinha"></span>
-                <span class="techStackLabelTexto">ALGUNS DOS MEUS PROJETOS</span>
-                <span class="techStackLinha"></span>
-            </div>
-        </div>
-        <section class="projetosTech">
-            <section class="projetoUni revelar">
-                <img src="assets/images/iluminare-desktop.png" alt="">
-                <div class="projDescricao">
-                    <h3>A Iluminare</h3>
-                    <p>Desenvolvimento e customização de layout em loja virtual utilizando a plataforma Nuvemshop, com ajustes em HTML, CSS e scripts para personalização da interface e melhoria da experiência do usuário.</p>
-                </div>
-                <div class="projBadge">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>Nuvem Shop</span>
-                </div>
-                <div class="btnVisit">
-                    <a href="https://www.ailuminare.com.br/" target="_blank">Visitar Site<i class="fas fa-external-link-alt"></i></a>
-                </div>
-            </section>
-
-            <section class="projetoUni revelar">
-                <img src="assets/images/anaGatto-desktop.png" alt="">
-                <div class="projDescricao">
-                    <h3>Ana Gatto</h3>
-                    <p>Website institucional desenvolvido para apresentação de serviços de massoterapia. O projeto teve foco na organização das informações, criação de uma interface simples e responsiva e estruturação das seções do site.</p>
-                </div>
-                <div class="projBadge">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-                <div class="btnVisit">
-                    <a href="https://anagatto.com.br/" target="_blank">Visitar Site<i class="fas fa-external-link-alt"></i></a>
-                </div>
-            </section>
-
-            <section class="projetoUni revelar">
-                <img src="assets/images/atelieZen-desktop.png" alt="">
-                <div class="projDescricao">
-                    <h3>Ateliê Estilo Zen</h3>
-                    <p>Loja virtual desenvolvida para comercialização de produtos artesanais e itens de decoração. O foco do projeto foi a organização da vitrine e a construção de uma navegação simples e intuitiva para os usuários.</p>
-                </div>
-                <div class="projBadge">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>Nuvem Shop</span>
-                </div>
-                <div class="btnVisit">
-                    <a href="https://estilozenatelie.com.br/" target="__blank">Visitar Site<i class="fas fa-external-link-alt"></i></a>
-                </div>
-            </section>
-        </section>
+    <section id="projetos" class="sectionProjetos revelar">
+        <div class="techStack"><h2 class="techStackTitulo"><span class="techStackBranco">ALGUNS DOS </span><span class="techStackDestaque">MEUS PROJETOS</span></h2></div>
+        <div class="filtros" id="filtros"></div>
+        <div class="projGrid" id="projGrid"></div>
     </section>
+    <dialog id="lightbox"><div class="lbBar"><span id="lbTitulo"></span><span><button id="lbPrev">←</button> <button id="lbNext">→</button> <button id="lbFechar">Fechar</button></span></div><img id="lbImg" alt=""></dialog>
 
-    <!-- ----- CONTATO ----->
-    <div class="techStack">
-        <h2 class="techStackTitulo">
-            <span class="techStackBranco">CONECTE-SE </span>
-            <span class="techStackDestaque">COMIGO</span>
-        </h2>
-    </div>
     <section id="contato" class="contato">
         <div class="contatoFormCard revelar">
             <div class="contatoFormTopo">
@@ -441,9 +351,7 @@
     </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script src="js/script.js"></script>
-<script src="js/animacoes.js"></script>
+<script type="module" src="/src/main.ts"></script>
 
 </body>
 </html>
