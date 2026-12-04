@@ -1,3 +1,5 @@
 import { defineConfig } from 'vite';
 
-export default defineConfig({ base: '/dev-portfolio/' });
+export default defineConfig({
+  base: process.env.VERCEL ? '/' : '/dev-portfolio/',
+});
