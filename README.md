@@ -2,7 +2,7 @@
 
 > Portfólio desenvolvido para apresentar minha trajetória, habilidades e projetos como Desenvolvedora Full Stack.
 
-Visite o portfólio: https://jadeferreira.github.io/dev-portfolio/ :)
+Visite o portfólio: https://dev-portfolio-jade-nu-61.vercel.app/ :)
 
 
 ## ✨ Sobre o Projeto
